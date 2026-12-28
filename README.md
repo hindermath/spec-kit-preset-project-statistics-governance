@@ -2,29 +2,31 @@
 
 <!-- current-package: 0.1.6 -->
 
-Paketkennung: **v0.1.6**. [Vorbereitung und Veröffentlichungsgrenze](docs/release-0.1.6-validation.md). Die Release-Seite und der externe Archivnachweis belegen die Veröffentlichung, nicht dieser Vorbereitungsstand. Frühere Versionsnachweise unten bleiben historisch.
+[Anleitung auf Deutsch](docs/user-guide.md) · [English overview](README.EN.md) · [English guide](docs/user-guide.EN.md)
 
-<span lang="en">Package identity: v0.1.6. The release page and external archive evidence prove publication, not this preparation snapshot. Earlier version records below remain historical.</span>
+Erkläre Projektzahlen anhand der Dateien und des geprüften Git-Stands.
 
-[Release-Abschluss und Verbesserungsprofil / Publication closeout and improvement profile](docs/release-0.1.2-validation.md).
+<a id="preset-start"></a>
 
-Der unten verlinkte Basispaket-Nachweis bleibt historisch; dieses Paket nimmt die Quellenkorrekturen als neue Version auf.
+## Einstieg / Getting started
 
-<span lang="en">The linked base-package evidence remains historical; this package includes the source corrections as a new version.</span>
+**v0.1.6** · Spec Kit `>=0.12.8` · Priorität / Priority **90**
 
-**Leserpfad / Reader path:** [Deutsch: Einstieg, Begriffe und Fehlerhilfe](docs/user-guide.md) · [English: start, terms and troubleshooting](docs/user-guide.EN.md).
+1. Öffne den Hauptordner deines Spec-Kit-Projekts mit `.specify`. Prüfe den Pfad mit `Get-Location` in PowerShell 7 oder `pwd` in Bash.
+2. Prüfe mit `specify preset list`, was bereits installiert ist. Wenn das Preset aufgelistet ist, vergleiche die Ausgabe von `specify preset info project-statistics-governance` mit der [Paketbeschreibung](preset.yml). Lies vor der Installation die [Anleitung zur Prüfung der Archivsumme](#verify-archive).
+3. Fehlt das Preset, prüfe die Voraussetzungen und das freigegebene Archiv vor der [Installation](#preset-install). Ist es vorhanden, beginne mit dem [Beispiel](docs/user-guide.md#example).
 
-Historisches Basispaket **v0.1.2**. Der [Release-Stand](https://github.com/hindermath/spec-kit-preset-project-statistics-governance/releases) wird getrennt geprüft; ein Commit auf main ist noch keine Veröffentlichung oder Installation.
+[Veröffentlichung](https://github.com/hindermath/spec-kit-preset-project-statistics-governance/releases/tag/v0.1.6) · [Versionshinweise v0.1.6](docs/release-0.1.6-validation.md) · [Früherer Nachweis v0.1.2](docs/release-0.1.2-validation.md)
 
-*Historical base package v0.1.2. The release page records actual publication separately; a main-branch commit is not publication or installation.*
+**English**
 
+Explain project figures using the files and the Git revision checked. Start in the project folder containing `.specify`. Check `specify preset list` before installing. Read the archive checksum instructions in the technical reference before installing. [Follow the English instructions](README.EN.md) or [try the example](docs/user-guide.EN.md#example).
 
-Patch **0.1.2** liefert die verbesserte zweisprachige Einstiegs- und
-Kompositionsdokumentation. Verhalten und Berechtigungsgrenzen bleiben erhalten.
-[Release-Nachweis / Release record](docs/release-0.1.2-validation.md).
+## Technische Referenz / Technical reference
 
-*Patch 0.1.2 packages the improved bilingual getting-started and composition
-guide. Behavior and authority boundaries remain unchanged.*
+Versionsangaben zu früheren Änderungen gelten für den jeweils genannten Stand. Das Paket und die installierte Version können voneinander abweichen.
+
+Earlier changes apply to the versions named there. Your installation may differ from this package.
 
 **Reproduzierbare Projekttransparenz fuer Git und Spec Kit.**
 **Reproducible project transparency for Git and Spec Kit.**
@@ -74,6 +76,7 @@ results -> troubleshooting. **Developers:** also read configuration, methodology
 and tests. **Maintainers/reviewers:** use the delivery guide and release evidence.
 
 <a id="purpose"></a>
+
 ## Zweck und Grenzen / Purpose and limits
 
 Die Statistik beantwortet: Welche getrackten Textartefakte enthaelt eine
@@ -99,6 +102,7 @@ default and remain assumptions when enabled. Never derive rankings, grades,
 security approval, product acceptance or certification from these statistics.
 
 <a id="prerequisites"></a>
+
 ## Voraussetzungen / Prerequisites
 
 | Voraussetzung / requirement | Bedeutung / meaning |
@@ -140,7 +144,10 @@ Learners may use other Git hosts. Download/installation needs network access;
 measurement performs no fetch or automatic tool installation.
 
 <a id="installation"></a>
+
 ## Installation und Pruefsumme / Installation and checksum
+
+<a id="verify-archive"></a>
 
 ### Paket zuerst pruefen / Verify the package first
 
@@ -204,6 +211,8 @@ automatically; uploaded assets such as SHA256SUMS are not assumed. An asset
 hash does not automatically identify the source archive. HTTPS or a tag name
 alone does not replace hash verification.
 
+<a id="preset-install"></a>
+
 ### In das Zielprojekt installieren / Install into the target project
 
 Im bereits initialisierten Spec-Kit-Zielprojekt / in the initialized target:
@@ -263,6 +272,7 @@ surfaces. Priority 90 does not schedule measurement or replace clean Git state
 and write authority.*
 
 <a id="workflow"></a>
+
 ## Erster vollstaendiger Ablauf / First complete workflow
 
 Alle Beispiele laufen vom Git-Root eines freigegebenen Zielprojekts aus und
@@ -379,6 +389,7 @@ output-only commits should not make their own measurement stale. Push, PR,
 review and merge remain separate project-governed steps.
 
 <a id="configuration"></a>
+
 ## Konfiguration / Configuration
 
 Die Initialisierung verwendet diese Struktur. `repositoryName` fuer das eigene
@@ -439,6 +450,7 @@ report and snapshot share a directory. Serialize writes and keep pilot and
 canonical statistics separate.
 
 <a id="results"></a>
+
 ## Ergebnisse verstehen / Understanding results
 
 | Datei / file | Aufgabe / role |
@@ -490,6 +502,7 @@ with an existing commit and valid date. Cutoff limits activity, **not** inventor
 reconstruction at that date. Status replays the stored snapshot binding.
 
 <a id="maintenance"></a>
+
 ## Wiederkehrende Pflege / Recurring maintenance
 
 Nach Feature-Abschluss zuerst die freigegebenen Quellaenderungen liefern,
@@ -512,6 +525,7 @@ calls do not depend on that UI. Installation grants no commit, push, merge
 or administrative authority.
 
 <a id="troubleshooting"></a>
+
 ## Fehlerhilfe / Troubleshooting
 
 Exitcode direkt nach dem Prozess lesen: Bash `echo "$?"`, PowerShell
@@ -545,6 +559,7 @@ Include versions, OS, sanitized command, exit code and source revision in
 reports. Do not publish tokens, private contents or sensitive repository paths.
 
 <a id="lifecycle"></a>
+
 ## Disable, Remove und Neuinstallation / Preset lifecycle
 
 Nur mit Projektfreigabe und erhaltenen verfassten Berichten verwenden.
@@ -570,6 +585,7 @@ vanish. Reinstall with the verified command without reinitializing existing
 contexts. Review registry, command surfaces and Git diff after each action.
 
 <a id="development"></a>
+
 ## Entwicklung und Tests / Development and tests
 
 Dieses eigenstaendige Repository ist Produktquelle; installierte Kopien sind
@@ -605,6 +621,7 @@ Unix-only cases are not counted as Windows evidence. Tests do not grant human
 acceptance.
 
 <a id="references"></a>
+
 ## Nachweise und Vertiefung / Evidence and references
 
 - [Messmethodik / Methodology](docs/methodology.md)
