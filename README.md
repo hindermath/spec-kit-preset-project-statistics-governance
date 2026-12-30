@@ -627,3 +627,20 @@ The current README explains regular release approval. The unchanged tag ZIP
 retains historical pre-release documentation, not a new package version.
 Catalog submission, more installations and legacy migration require separate
 decisions; publication performs no rollout.
+
+## Einsatz und Feldtests / Practical use and field testing
+
+- **Praktischer Einsatz** — [TuiVision][practice-1] und [Agent Operations Cockpit][practice-2] führen v0.1.4 als aktiviert.
+- **Feldtest** — [Szenario A][practice-field] (`Partial`) mit C# auf macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. Die Statistik wurde nur in der Vorschau geprüft. [Separater Feldtest][practice-history] für v0.1.0 in drei Repositories mit PowerShell 7 auf macOS und Linux abgenommen.
+- **Kontinuierliche Verbesserung** — Die Vorschau lässt die Reproduzierbarkeit offen. Die nächste Prüfung sollte die Ausgabe am selben Commit wiederholen.
+- **Aussagegrenzen** — Die Register belegen die Installation. Szenario A nennt keine getestete Preset-Version. Hier wurde keine neue, an einen Commit gebundene Statistik erzeugt.
+
+- **Practical use** — [TuiVision][practice-1] and [Agent Operations Cockpit][practice-2] list v0.1.4 as enabled.
+- **Field testing** — [Scenario A][practice-field] (`Partial`) with C# on macOS 27.2, .NET SDK 11.0.100, `LocalImplementation`. Only the statistics preview was checked. [Separate field test][practice-history] accepted for v0.1.0 in three repositories using PowerShell 7 on macOS and Linux.
+- **Continuous improvement** — Preview leaves reproducibility open. Repeat the next measurement at the same commit.
+- **Evidence boundaries** — The registries establish installation. Scenario A does not identify the tested preset version. This run did not produce new commit-bound statistics.
+
+[practice-1]: https://github.com/hindermath/TuiVision/blob/756eedb00bfc99cc9907bf55cd0a74c7bca60ffb/.specify/presets/.registry
+[practice-2]: https://github.com/hindermath/agent-operations-cockpit/blob/1d5d9e73a3ab9d1b3fa81858389ed20185b56e47/.specify/presets/.registry
+[practice-field]: https://github.com/hindermath/home-baseline/blob/13e2a2aea8d8a602f99ba8fcbbebb72129aa4f6b/docs/runbooks/preset-e2e/evidence/scenario-a-mac-b-csharp.md#evidence-coverage-limits
+[practice-history]: https://github.com/hindermath/spec-kit-preset-project-statistics-governance/blob/fff66ccbeb90b01d3dc4318e43b66055eb447799/docs/field-tests/v0.1.0/report.md#entscheidung-und-umfang--decision-and-scope
