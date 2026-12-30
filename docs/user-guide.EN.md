@@ -1,10 +1,10 @@
 # Project Statistics Governance – User guide
 
-<!-- current-package: 0.1.7 -->
+<!-- current-package: 0.1.8 -->
 
 [Deutsch](user-guide.md) · [English overview](../README.EN.md) · [Technical reference](../README.md)
 
-**v0.1.7** · [Release](https://github.com/hindermath/spec-kit-preset-project-statistics-governance/releases/tag/v0.1.7) · [Version notes v0.1.7](release-0.1.7-validation.md) · [Earlier record v0.1.2](release-0.1.2-validation.md)
+**v0.1.8** · [Release](https://github.com/hindermath/spec-kit-preset-project-statistics-governance/releases) · [Version notes v0.1.8](release-0.1.8-validation.md) · [Earlier record v0.1.2](release-0.1.2-validation.md)
 
 [Start](#start) · [Example](#example) · [Terms](#terms) · [Roles](#routing) · [Troubleshooting](#help) · [Sources](#references)
 
@@ -27,7 +27,7 @@ specify preset info project-statistics-governance
 specify preset resolve project-statistics-contract
 ~~~
 
-Expect `info` to show `project-statistics-governance` at v0.1.7. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
+Expect `info` to show `project-statistics-governance` at v0.1.8. `resolve` shows which source provides the template. Check that source before use. If it differs, check the project profile first.
 
 <a id="example"></a>
 
